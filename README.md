@@ -15,9 +15,9 @@ I'm building it from scratch in C++17. It's a digital audio workstation, but it'
 ## Currently building
 
 <a href="[https://github.com/currentsuspect/Aestra](https://github.com/currentsuspect/Aestra)">
-&#x20; \<img src="assets/aestra-arrange.png" alt="Aestra in the Solace theme: a 15-track arrangement with real audio waveforms" width="100%">
+&#x20; <img src="assets/aestra-arrange.png" alt="Aestra in the Solace theme: a 15-track arrangement with real audio waveforms" width="100%">
 </a>
-<p align="center">\<sub>Aestra in the Solace theme. A 15-track arrangement of real stems.</sub></p>
+<p align="center"><sub>Aestra in the Solace theme. A 15-track arrangement of real stems.</sub></p>
 
 [**Aestra**](https://github.com/currentsuspect/Aestra) is a digital audio workstation I'm building from the ground up. It has its own UI stack (OpenGL), audio engine (RtAudio), VST3 hosting, a step-sequencer rack, a mixer, and a scriptable control surface called Muse.
 
@@ -30,12 +30,12 @@ It's currently in alpha. Public beta is **25 December 2026**, for Windows and Li
 <a href="[https://github.com/currentsuspect/Aestra](https://github.com/currentsuspect/Aestra)">
 &#x20; <img src="assets/aestra-write.png" alt="Aestra's piano roll with chord labels and Muse suggestions for the next bar" width="100%">
 </a>
-<p align="center">\<sub>The piano roll names the chords as you write, and Muse offers ideas for the next bar.\</sub>\</p>
+<p align="center"><sub>The piano roll names the chords as you write, and Muse offers ideas for the next bar.</sub></p>
 
 <p>
-&#x20; <a href="[https://aestra.studio](https://aestra.studio)">\<img alt="Website" src="[https://img.shields.io/badge/aestra.studio-0e0b09?style=for-the-badge&logo=safari&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/badge/aestra.studio-0e0b09?style=for-the-badge\&logo=safari\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)">\</a>
-&#x20; <a href="[https://github.com/currentsuspect/Aestra](https://github.com/currentsuspect/Aestra)">\<img alt="Aestra on GitHub" src="[https://img.shields.io/github/stars/currentsuspect/Aestra?style=for-the-badge&logo=github&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/github/stars/currentsuspect/Aestra?style=for-the-badge\&logo=github\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)">\</a>
-&#x20; <a href="[https://www.youtube.com/@aestrastudios](https://www.youtube.com/@aestrastudios)">\<img alt="YouTube" src="[https://img.shields.io/badge/@aestrastudios-0e0b09?style=for-the-badge&logo=youtube&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/badge/@aestrastudios-0e0b09?style=for-the-badge\&logo=youtube\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)">\</a>
+&#x20; <a href="[https://aestra.studio](https://aestra.studio)">\<img alt="Website" src="[https://img.shields.io/badge/aestra.studio-0e0b09?style=for-the-badge&logo=safari&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/badge/aestra.studio-0e0b09?style=for-the-badge\&logo=safari\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)"></a>
+&#x20; <a href="[https://github.com/currentsuspect/Aestra](https://github.com/currentsuspect/Aestra)"><img alt="Aestra on GitHub" src="[https://img.shields.io/github/stars/currentsuspect/Aestra?style=for-the-badge&logo=github&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/github/stars/currentsuspect/Aestra?style=for-the-badge\&logo=github\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)">\</a>
+&#x20; <a href="[https://www.youtube.com/@aestrastudios](https://www.youtube.com/@aestrastudios)"><img alt="YouTube" src="[https://img.shields.io/badge/@aestrastudios-0e0b09?style=for-the-badge&logo=youtube&logoColor=ff8a4c&labelColor=0e0b09&color=382f27](https://img.shields.io/badge/@aestrastudios-0e0b09?style=for-the-badge\&logo=youtube\&logoColor=ff8a4c\&labelColor=0e0b09\&color=382f27)">\</a>
 </p>
 
 ## What I work with
@@ -74,5 +74,5 @@ It's currently in alpha. Public beta is **25 December 2026**, for Windows and Li
 - **Keep exploring.** I don't want to specialize my curiosity. There's too much interesting stuff out there.
 
 <p align="center">
-&#x20; \<sub>Music · Software · Design · Philosophy\</sub>
+&#x20; <sub>Music · Software · Design · Philosophy</sub>
 </p>
